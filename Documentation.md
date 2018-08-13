@@ -1,4 +1,3 @@
-# SWITCH GUI Light Dev Documentation
 
 ## General overview
 
